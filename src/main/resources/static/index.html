@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Employee Management System</h1>
+            <p>Manage your employee records easily</p>
+        </header>
+
+        <section class="form-section">
+            <h2 id="formTitle">Add New Employee</h2>
+
+            <form id="employeeForm">
+                <input type="hidden" id="employeeId">
+
+                <input type="text" id="name"
+                    placeholder="Employee Name" required>
+
+                <input type="email" id="email"
+                    placeholder="Email Address" required>
+
+                <input type="text" id="department"
+                    placeholder="Department" required>
+
+                <input type="number" id="salary"
+                    placeholder="Salary" min="0" step="0.01" required>
+
+                <button type="submit" id="submitButton">
+                    Add Employee
+                </button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Employee Records</h2>
+
+            <input type="text" id="search"
+                placeholder="Search employees by name...">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Salary</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="employeeTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
